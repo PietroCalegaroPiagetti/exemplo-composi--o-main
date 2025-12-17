@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head> 
+    <script src="htmx.min.js"></script>
+</head>
+
+<body>
+<template   hx-get="cabecalho.html"
+            hx-target="#cabecalho"
+            hx-trigger="load">
+</template>
+<template hx-get="rodape.html" hx-target="#rodape" hx-trigger="load"></template> 
+<template hx-get="produto_basico.html" hx-target="#prod-a" hx-trigger="load"></template>
+<template hx-get="produto_vip.html" hx-target="#prod-b" hx-trigger="load"></template>
+
+
+<div id="cabecalho">
+    
+</div>
+
+<h2 class="page-title" style="text-align: center; margin-top: 20px; color:#4da3ff; font-family: Arial, Helvetica, sans-serif;">Lista de Planos</h2>
+
+<div class="planos-container">
+    <table class="planos-table">
+        <tr>
+            <td id="prod-a"></td>
+            <td id="prod-b"></td>
+        </tr>
+    </table>
+</div>
+
+<div id="rodape">
+    
+</div>
+
+</body>
